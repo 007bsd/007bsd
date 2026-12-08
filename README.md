@@ -5,4 +5,4 @@
 </picture>
 </a>
 
-**Sources:** [007bsd.com](https://007bsd.com) · [CVEs](https://007bsd.com/cves/) · [OpenSSL credits](https://openssl-library.org/news/vulnerabilities/) · [Papers](https://007bsd.com/research/) · [Citations](https://007bsd.com/research/#citations) · [Press](https://007bsd.com/research/#coverage) · [Wycheproof](https://github.com/C2SP/wycheproof/pull/274)
+**Sources:** [007bsd.com](https://007bsd.com) · [CVEs](https://007bsd.com/cves/) · [OpenSSL credits](https://openssl-library.org/news/vulnerabilities/) · [NGCC](https://ngcc.dev/reports/index.html) · [Papers](https://007bsd.com/research/) · [Citations](https://007bsd.com/research/#citations) · [Press](https://007bsd.com/research/#coverage) · [Wycheproof](https://github.com/C2SP/wycheproof/pull/274)
