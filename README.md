@@ -1,7 +1,7 @@
 <a href="https://007bsd.com">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://007bsd.com/card/dark.svg?v=20261209">
-  <img src="https://007bsd.com/card/light.svg?v=20261209" alt="Bhabani Sankar Das (007bsd): CVEs, papers and research highlights. Details at 007bsd.com" width="880">
+  <source media="(prefers-color-scheme: dark)" srcset="https://007bsd.com/card/dark.svg?v=20261209b">
+  <img src="https://007bsd.com/card/light.svg?v=20261209b" alt="Bhabani Sankar Das (007bsd): CVEs, papers and research highlights. Details at 007bsd.com" width="880">
 </picture>
 </a>
 
