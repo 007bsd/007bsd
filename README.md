@@ -5,4 +5,4 @@
 </picture>
 </a>
 
-**Sources:** [007bsd.com](https://007bsd.com) · [CVEs](https://007bsd.com/cves/) · [OpenSSL credits](https://openssl-library.org/news/vulnerabilities/) · [NGCC](https://ngcc.dev/reports/index.html) · [NIST Round 3](https://007bsd.com/cryptanalysis/nist/) · [Papers](https://007bsd.com/research/) · [Google Scholar](https://scholar.google.com/citations?user=ZZtmRkQAAAAJ) · [Citations](https://007bsd.com/research/#citations) · [Press](https://007bsd.com/research/#coverage) · [Wycheproof](https://github.com/C2SP/wycheproof/pull/274)
+**Sources:** [007bsd.com](https://007bsd.com) · [CVEs](https://007bsd.com/cves/) · [OpenSSL credits](https://openssl-library.org/news/vulnerabilities/) · [NGCC](https://007bsd.com/cryptanalysis/ngcc/) · [NIST Round 3](https://007bsd.com/cryptanalysis/nist/) · [Papers](https://007bsd.com/research/) · [Google Scholar](https://scholar.google.com/citations?user=ZZtmRkQAAAAJ) · [Citations](https://007bsd.com/research/#citations) · [Press](https://007bsd.com/research/#coverage) · [Wycheproof](https://github.com/C2SP/wycheproof/pull/274)
